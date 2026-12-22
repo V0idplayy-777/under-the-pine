@@ -8,7 +8,7 @@ const data = f => Object.fromEntries(new FormData(f));
 
 // ur identity. lose this = lose ur stuff
 let key = localStorage.pineKey;
-if (!key) key = localStorage.pineKey = [...crypto.getRandomValues(new Uint8Array(16))].map(b => b.toString(16).padStart(2, "0")).join("");
+if (!key || key.length < 16) key = localStorage.pineKey = [...crypto.getRandomValues(new Uint8Array(16))].map(b => b.toString(16).padStart(2, "0")).join("");
 
 let code = location.hash.slice(1), me, unsub;
 
