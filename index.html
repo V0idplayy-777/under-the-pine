@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>under the pine</title>
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/convex@1.31.0/dist/browser.bundle.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked@16.3.0/lib/marked.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.5.0/dist/purify.min.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+</head>
+<body>
+<header><h1 id="title">under the pine</h1><p id="sub">leave your mates a present. no peeking til the 25th.</p></header>
+<canvas id="scene"></canvas>
+<main>
+  <ul id="gifts"></ul>
+
+  <form id="give" hidden>
+    <h2>leave a present</h2>
+    <label>from <input name="from" maxlength="30" required></label>
+    <label>message (markdown works) <textarea name="msg" rows="5" maxlength="2000" required></textarea></label>
+    <label>box <select name="present"><option value="0">square</option><option value="1">round</option><option value="2">long</option></select></label>
+    <label>wrapping <input type="color" name="color" value="#c0392b"></label>
+    <button>put it under the tree</button>
+  </form>
+
+  <form id="join"><label>friend's code <input name="code" required></label> <button>go</button></form>
+
+  <details id="mine"><summary>my tree &amp; stuff</summary>
+    <p id="codes"></p>
+    <form id="plant">
+      <label>your name <input name="name" maxlength="30" required></label>
+      <label>tree <select name="style"><option value="0">classic pine</option><option value="1">skinny one</option></select></label>
+      <label>background <input type="color" name="bg" value="#24364b"></label>
+      <button>save tree</button>
+    </form>
+    <ul id="sent"></ul>
+    <form id="restore"><label>lost your stuff? paste secret key <input name="key" required></label> <button>restore</button></form>
+  </details>
+</main>
+<dialog id="card"><div id="body"></div><form method="dialog"><button>close</button></form></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

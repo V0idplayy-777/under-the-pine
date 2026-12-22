@@ -1,0 +1,13 @@
+body { margin: 0; background: #24364b; color: #222; font: 19px/1.4 "Patrick Hand", cursive; }
+header { color: #fff; text-shadow: 0 1px 3px #000; padding: 12px 18px 0; }
+h1 { margin: 0; font-size: 2.2rem; } header p { margin: 0; }
+canvas { display: block; width: 100%; height: 60vh; touch-action: pan-y; }
+main { max-width: 440px; margin: 0 auto; padding: 0 14px 40px; }
+main > form, details { background: #fffdf5; border: 2px solid #222; box-shadow: 4px 4px 0 #0006; padding: 12px; margin-bottom: 18px; }
+label { display: block; margin-bottom: 8px; }
+input:not([type=color]), textarea, select { display: block; box-sizing: border-box; width: 100%; font: inherit; border: 0; border-bottom: 2px solid #999; background: transparent; }
+button { font: inherit; background: #ffd966; border: 2px solid #222; padding: 3px 12px; cursor: pointer; }
+ul { list-style: none; padding: 0; }
+#gifts { display: flex; flex-wrap: wrap; gap: 8px; }
+dialog { max-width: 85vw; width: 380px; overflow-wrap: anywhere; border: 2px solid #222; }
+[hidden] { display: none !important; }
